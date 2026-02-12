@@ -1,0 +1,52 @@
+body {
+    background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+    font-family: "Alan Sans", sans-serif;
+}
+
+.welcome-card {
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.welcome-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.option-btn {
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.table-card {
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+    background: white;
+}
+
+thead {
+    border-radius: 12px !important;
+}
+
+table tr:hover {
+    background-color: #eef5ff !important;
+    transition: background .2s ease;
+}
+
+/* Contenedor de botones */
+.btn-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;        /* evita que se salgan en pantallas pequeñas */
+}
+
+.btn-actions .btn {
+    margin: 0 !important;  /* evita saltos inesperados */
+}
+
+.option-btn {
+    border-radius: 12px;
+    min-width: 180px;       /* hace que los botones midan lo mismo */
+}

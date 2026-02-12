@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/icon.png" type="image/x-icon">
+    <title>Iniciar Sesión - Tutorías</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="login-box">
+            <!-- Cartel de mensajes -->
+            <div id="msgBox" class="msg"></div>
+            <h2>Tutorías</h2>
+            <img src="img/logo.png" alt="Logo Tutorías" class="logo">
+
+            <!-- LOGIN -->
+            <div id="loginForm">
+                <div class="form-group">
+                    <input type="text" id="txtUsuario" placeholder="Matrícula">
+                </div>
+
+                <div class="form-group">
+                    <input type="password" id="txtPassword" placeholder="Contraseña">
+                </div>
+
+                <button id="btnLogin">Iniciar Sesión</button>
+
+                <p style="margin-top: 1rem; font-size: .9rem;">
+                    ¿No tienes cuenta?
+                    <a id="showRegister" style="cursor:pointer;color:#4a90e2;font-weight:bold;">Regístrate</a>
+                </p>
+            </div>
+
+            <!-- REGISTRO -->
+            <div id="registerForm" style="display:none;">
+                <div class="form-group">
+                    <input type="text" id="regNombre" placeholder="Nombre">
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="regApellido" placeholder="Apellido">
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="regMatricula" placeholder="Matrícula">
+                </div>
+
+                <div class="form-group">
+                    <input type="password" id="regPassword" placeholder="Contraseña">
+                </div>
+
+                <button id="btnRegistrar">Crear Cuenta</button>
+
+                <p style="margin-top: 1rem; font-size: .9rem;">
+                    ¿Ya tienes cuenta?
+                    <a id="showLogin" style="cursor:pointer;color:#4a90e2;font-weight:bold;">Inicia sesión</a>
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- FIREBASE -->
+     <script type="module" src="index.js"></script>
+</body>
+
+</html>

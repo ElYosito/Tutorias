@@ -1,0 +1,82 @@
+body {
+    background: linear-gradient(to bottom right, #eef2f3, #d9e7ff);
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.card {
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.01);
+    box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.materia-card {
+    border-left: 5px solid #0d6efd;
+}
+
+select.form-control {
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.btn {
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.btnAgregar {
+    background-color: #22bb33;
+    color: white;
+}
+
+.btnAgregar:hover {
+    background-color: #1da62d;
+    color: white;
+}
+
+.btnGuardar {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btnGuardar:hover {
+    background-color: #0a58ca;
+}
+
+#contenedorMaterias .card {
+    animation: fadeInUp 0.4s ease both;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile mejoras */
+@media (max-width: 768px) {
+    .btn-actions {
+        text-align: center;
+    }
+
+    .btn-actions .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #btnAgregarMateria,
+    #btnGuardarTodo {
+        margin-top: 10px !important;
+    }
+}
